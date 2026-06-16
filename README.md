@@ -2,6 +2,27 @@
 
 Suite de tests de integración con **Jest** + **Supertest**, organizada por sprint. Cubren los endpoints REST principales del backend: autenticación, gestión de proyectos, administración, dashboard, chat, IA, likes/comentarios, colaboradores, archivos, versionado, recuperación de contraseña y donaciones.
 
+## ✅ Resultados de la suite de tests
+
+Última ejecución completada con **todos los tests en verde**:
+
+Test Suites: 10 passed, 10 total
+
+Tests:       227 passed, 227 total
+
+Snapshots:   0 total
+
+Time:        26.915 s
+
+- **10 suites** — cada archivo `.test.js` corrió sin errores (1 por cada sprint1/auth, sprint1/landing, sprint1/proyectos, sprint1/usuarios, sprint2/adminProyectos, sprint2/chat, sprint2/dashboard, sprint2/iaYLikes, sprint3, sprint4).
+- **227 casos de prueba** individuales aprobados, cero fallos.
+- **Sin snapshots** — todos los tests son de integración HTTP, no de componentes UI.
+- **~27 segundos** de ejecución total en entorno local.
+
+<img width="331" height="115" alt="image" src="https://github.com/user-attachments/assets/26e72266-3914-416e-bf04-fe3149bd5e83" />
+
+
+
 ## Stack utilizado
 
 - **Jest 30** (modo ESM, sin Babel)

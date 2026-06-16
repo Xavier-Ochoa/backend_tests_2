@@ -96,31 +96,31 @@ npx cross-env NODE_OPTIONS=--experimental-vm-modules jest tests/v2/sprint1
 
 ### Endpoints probados
 
-| Método | Endpoint | Archivo |
-|---|---|---|
-| POST | `/api/auth/registro` | auth.test.js |
-| GET | `/api/auth/confirm/:token` | auth.test.js |
-| POST | `/api/auth/reenviar-confirmacion` | auth.test.js |
-| POST | `/api/auth/login` | auth.test.js |
-| POST | `/api/auth/logout` | auth.test.js |
-| GET | `/api/auth/perfil` | auth.test.js |
-| PUT | `/api/auth/perfil` | auth.test.js |
-| GET | `/api/auth/random-image` | auth.test.js |
-| GET | `/api/auth/frases` | auth.test.js |
-| GET | `/api/proyectos` | landing.test.js |
-| GET | `/api/proyectos/destacados` | landing.test.js |
-| GET | `/api/proyectos/categoria/:tipo` | landing.test.js |
-| GET | `/api/proyectos/estudiante/:id` | landing.test.js |
-| GET | `/api/proyectos/:id` | landing.test.js |
-| POST | `/api/proyectos` | proyectos.test.js |
-| PUT | `/api/proyectos/:id` | proyectos.test.js |
-| DELETE | `/api/proyectos/:id` | proyectos.test.js |
-| GET | `/api/proyectos/usuario/mis-proyectos` | proyectos.test.js |
-| PATCH | `/api/auth/usuarios/:id/rol` | usuarios.test.js |
-| GET | `/api/admin/estudiantes` | usuarios.test.js |
-| GET | `/api/admin/estudiantes/estadisticas` | usuarios.test.js |
-| GET | `/api/admin/estudiantes/:id` | usuarios.test.js |
-| PATCH | `/api/admin/estudiantes/:id/estado` | usuarios.test.js |
+| Método | Endpoint | Archivo | Descripción |
+|---|---|---|---|
+| POST | `/api/auth/registro` | auth.test.js | Crear cuenta nueva |
+| GET | `/api/auth/confirm/:token` | auth.test.js | Confirmar cuenta por correo |
+| POST | `/api/auth/reenviar-confirmacion` | auth.test.js | Reenviar correo de confirmación |
+| POST | `/api/auth/login` | auth.test.js | Iniciar sesión |
+| POST | `/api/auth/logout` | auth.test.js | Cerrar sesión |
+| GET | `/api/auth/perfil` | auth.test.js | Ver perfil propio |
+| PUT | `/api/auth/perfil` | auth.test.js | Editar perfil propio |
+| GET | `/api/auth/random-image` | auth.test.js | Obtener imagen aleatoria decorativa |
+| GET | `/api/auth/frases` | auth.test.js | Obtener frase motivacional |
+| GET | `/api/proyectos` | landing.test.js | Listar proyectos públicos aprobados |
+| GET | `/api/proyectos/destacados` | landing.test.js | Listar proyectos destacados |
+| GET | `/api/proyectos/categoria/:tipo` | landing.test.js | Filtrar proyectos por categoría |
+| GET | `/api/proyectos/estudiante/:id` | landing.test.js | Ver proyectos públicos de un estudiante |
+| GET | `/api/proyectos/:id` | landing.test.js | Ver detalle de un proyecto |
+| POST | `/api/proyectos` | proyectos.test.js | Crear proyecto |
+| PUT | `/api/proyectos/:id` | proyectos.test.js | Editar proyecto |
+| DELETE | `/api/proyectos/:id` | proyectos.test.js | Eliminar proyecto |
+| GET | `/api/proyectos/usuario/mis-proyectos` | proyectos.test.js | Listar mis proyectos |
+| PATCH | `/api/auth/usuarios/:id/rol` | usuarios.test.js | Cambiar rol de un usuario |
+| GET | `/api/admin/estudiantes` | usuarios.test.js | Listar todos los usuarios |
+| GET | `/api/admin/estudiantes/estadisticas` | usuarios.test.js | Ver estadísticas globales de usuarios |
+| GET | `/api/admin/estudiantes/:id` | usuarios.test.js | Ver detalle de un usuario |
+| PATCH | `/api/admin/estudiantes/:id/estado` | usuarios.test.js | Activar o desactivar un usuario |
 
 ### `auth.test.js` — Registro, login y perfil
 
@@ -275,29 +275,29 @@ npx cross-env NODE_OPTIONS=--experimental-vm-modules jest tests/v2/sprint2
 
 ### Endpoints probados
 
-| Método | Endpoint | Archivo |
-|---|---|---|
-| PUT | `/api/admin/proyectos/:id/aprobar` | adminProyectos.test.js |
-| PUT | `/api/admin/proyectos/:id/rechazar` | adminProyectos.test.js |
-| PUT | `/api/admin/proyectos/:id/desactivar` | adminProyectos.test.js |
-| PUT | `/api/admin/proyectos/:id/reactivar` | adminProyectos.test.js |
-| PUT | `/api/proyectos/:id/publicar` | adminProyectos.test.js |
-| GET | `/api/admin/proyectos` | adminProyectos.test.js |
-| GET | `/api/admin/proyectos/buscar` | adminProyectos.test.js |
-| GET | `/api/admin/proyectos/:id` | adminProyectos.test.js |
-| PUT | `/api/admin/proyectos/:id` | adminProyectos.test.js |
-| POST | `/api/chat/mensaje` | chat.test.js |
-| GET | `/api/chat/mensajes` | chat.test.js |
-| POST | `/api/chat/admin/responder` | chat.test.js |
-| GET | `/api/chat/admin/conversaciones` | chat.test.js |
-| GET | `/api/chat/admin/mensajes/:userId` | chat.test.js |
-| GET | `/api/dashboard/admin` | dashboard.test.js |
-| GET | `/api/dashboard/usuario` | dashboard.test.js |
-| POST | `/api/ia/generar-titulo` | iaYLikes.test.js |
-| POST | `/api/proyectos/:id/like` | iaYLikes.test.js |
-| DELETE | `/api/proyectos/:id/like` | iaYLikes.test.js |
-| POST | `/api/proyectos/:id/comentarios` | iaYLikes.test.js |
-| DELETE | `/api/proyectos/:id/comentarios/:comentarioId` | iaYLikes.test.js |
+| Método | Endpoint | Archivo | Descripción |
+|---|---|---|---|
+| PUT | `/api/admin/proyectos/:id/aprobar` | adminProyectos.test.js | Aprobar un proyecto |
+| PUT | `/api/admin/proyectos/:id/rechazar` | adminProyectos.test.js | Rechazar un proyecto |
+| PUT | `/api/admin/proyectos/:id/desactivar` | adminProyectos.test.js | Desactivar un proyecto |
+| PUT | `/api/admin/proyectos/:id/reactivar` | adminProyectos.test.js | Reactivar un proyecto desactivado |
+| PUT | `/api/proyectos/:id/publicar` | adminProyectos.test.js | Publicar proyecto aprobado |
+| GET | `/api/admin/proyectos` | adminProyectos.test.js | Listar todos los proyectos (admin) |
+| GET | `/api/admin/proyectos/buscar` | adminProyectos.test.js | Buscar proyectos por texto |
+| GET | `/api/admin/proyectos/:id` | adminProyectos.test.js | Ver detalle de proyecto (admin) |
+| PUT | `/api/admin/proyectos/:id` | adminProyectos.test.js | Editar proyecto como admin |
+| POST | `/api/chat/mensaje` | chat.test.js | Enviar mensaje al soporte |
+| GET | `/api/chat/mensajes` | chat.test.js | Ver historial de mi chat |
+| POST | `/api/chat/admin/responder` | chat.test.js | Admin responde a un usuario |
+| GET | `/api/chat/admin/conversaciones` | chat.test.js | Listar conversaciones activas (admin) |
+| GET | `/api/chat/admin/mensajes/:userId` | chat.test.js | Ver historial de un usuario (admin) |
+| GET | `/api/dashboard/admin` | dashboard.test.js | Ver estadísticas globales de la plataforma |
+| GET | `/api/dashboard/usuario` | dashboard.test.js | Ver estadísticas personales del usuario |
+| POST | `/api/ia/generar-titulo` | iaYLikes.test.js | Generar títulos sugeridos con IA |
+| POST | `/api/proyectos/:id/like` | iaYLikes.test.js | Dar like a un proyecto |
+| DELETE | `/api/proyectos/:id/like` | iaYLikes.test.js | Quitar like a un proyecto |
+| POST | `/api/proyectos/:id/comentarios` | iaYLikes.test.js | Comentar un proyecto |
+| DELETE | `/api/proyectos/:id/comentarios/:comentarioId` | iaYLikes.test.js | Eliminar un comentario |
 
 ### `adminProyectos.test.js` — Control administrativo de proyectos
 
@@ -446,22 +446,22 @@ npx cross-env NODE_OPTIONS=--experimental-vm-modules jest tests/v2/sprint3
 
 ### Endpoints probados
 
-| Método | Endpoint |
-|---|---|
-| PUT | `/api/auth/password` |
-| GET | `/api/proyectos/:id/colaboradores` |
-| POST | `/api/proyectos/:id/colaboradores` |
-| DELETE | `/api/proyectos/:id/colaboradores/:colabId` |
-| PUT | `/api/proyectos/:id/colaborador` |
-| GET | `/api/proyectos/donde-colaboro` |
-| GET | `/api/proyectos/mis-proyectos-con-colaboradores` |
-| PUT | `/api/proyectos/:id/documento` |
-| GET | `/api/proyectos/:id/documento` |
-| DELETE | `/api/proyectos/:id/documento` |
-| DELETE | `/api/proyectos/:id/imagenes` |
-| POST | `/api/proyectos/:id/versiones` |
-| GET | `/api/proyectos/versiones/:proyectoId` |
-| GET | `/api/admin/proyectos/versiones/:proyectoId` |
+| Método | Endpoint | Archivo | Descripción |
+|---|---|---|---|
+| PUT | `/api/auth/password` | sprint3.test.js | Cambiar contraseña estando autenticado |
+| GET | `/api/proyectos/:id/colaboradores` | sprint3.test.js | Listar colaboradores de un proyecto |
+| POST | `/api/proyectos/:id/colaboradores` | sprint3.test.js | Agregar colaborador a un proyecto |
+| DELETE | `/api/proyectos/:id/colaboradores/:colabId` | sprint3.test.js | Eliminar colaborador de un proyecto |
+| PUT | `/api/proyectos/:id/colaborador` | sprint3.test.js | Editar proyecto como colaborador |
+| GET | `/api/proyectos/donde-colaboro` | sprint3.test.js | Ver proyectos donde colaboro |
+| GET | `/api/proyectos/mis-proyectos-con-colaboradores` | sprint3.test.js | Ver mis proyectos que tienen colaboradores |
+| PUT | `/api/proyectos/:id/documento` | sprint3.test.js | Subir PDF al proyecto |
+| GET | `/api/proyectos/:id/documento` | sprint3.test.js | Descargar PDF del proyecto |
+| DELETE | `/api/proyectos/:id/documento` | sprint3.test.js | Eliminar PDF del proyecto |
+| DELETE | `/api/proyectos/:id/imagenes` | sprint3.test.js | Eliminar imagen del proyecto |
+| POST | `/api/proyectos/:id/versiones` | sprint3.test.js | Crear nueva versión del proyecto |
+| GET | `/api/proyectos/versiones/:proyectoId` | sprint3.test.js | Ver historial de versiones (usuario) |
+| GET | `/api/admin/proyectos/versiones/:proyectoId` | sprint3.test.js | Ver historial de versiones (admin) |
 
 ### `sprint3.test.js`
 
@@ -541,12 +541,12 @@ npx cross-env NODE_OPTIONS=--experimental-vm-modules jest tests/v2/sprint4
 
 ### Endpoints probados
 
-| Método | Endpoint |
-|---|---|
-| POST | `/api/auth/recuperarpassword` |
-| GET | `/api/auth/recuperarpassword/:token` |
-| POST | `/api/auth/nuevopassword/:token` |
-| POST | `/api/donaciones` |
+| Método | Endpoint | Archivo | Descripción |
+|---|---|---|---|
+| POST | `/api/auth/recuperarpassword` | sprint4.test.js | Solicitar correo de recuperación de contraseña |
+| GET | `/api/auth/recuperarpassword/:token` | sprint4.test.js | Validar enlace de recuperación |
+| POST | `/api/auth/nuevopassword/:token` | sprint4.test.js | Establecer nueva contraseña con el token |
+| POST | `/api/donaciones` | sprint4.test.js | Procesar donación con Stripe |
 
 ### `sprint4.test.js`
 
